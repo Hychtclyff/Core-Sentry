@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "128284795601",
+    "project_id": "test-firebase-flutter-28946",
+    "storage_bucket": "test-firebase-flutter-28946.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:128284795601:android:415a2ce6c93e9961f0dbf0",
+        "android_client_info": {
+          "package_name": "com.example.sistem_ortu"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "128284795601-t7hqqnj1nkij6m2qdujktroiebn49uil.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.sistem_ortu",
+            "certificate_hash": "d620dc76d49375134862c786f84016aa1cb48fb7"
+          }
+        },
+        {
+          "client_id": "128284795601-ngh5aja15c08dphe7i3fpg774m71ikri.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJbgn4YZBozD97qSmmnAz3xE3bYXtDdlc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "128284795601-ngh5aja15c08dphe7i3fpg774m71ikri.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "128284795601-ra9aan9p93fjp092tqannbpd1irdbvju.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.sistemOrtu"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:128284795601:android:3d4269b7651010eff0dbf0",
+        "android_client_info": {
+          "package_name": "com.usernameanda.coresentry"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "128284795601-ngh5aja15c08dphe7i3fpg774m71ikri.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJbgn4YZBozD97qSmmnAz3xE3bYXtDdlc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "128284795601-ngh5aja15c08dphe7i3fpg774m71ikri.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "128284795601-ra9aan9p93fjp092tqannbpd1irdbvju.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.sistemOrtu"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
