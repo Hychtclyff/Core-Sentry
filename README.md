@@ -41,5 +41,5 @@ CORE-SENTRY adalah aplikasi berbasis Flutter yang dirancang khusus untuk membant
 
 1. **Clone Proyek**
    ```bash
-   git clone [https://github.com/usernamekamu/core_sentry.git](https://github.com/usernamekamu/core_sentry.git)
+   git clone https://github.com/Hychtclyff/Core-Sentry.git
    cd core_sentry
